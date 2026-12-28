@@ -2,6 +2,18 @@
 
 `cn-beijing`、`ap-southeast-8`、`cn-chengdu`、`cn-hongkong`、`cn-hangzhou`、`ap-southeast-1`、`cn-shanghai`、`cn-shenzhen`、`ap-northeast-1`、`us-east-1`、`us-west-1`、`cn-wulanchabu`、`cn-zhongwei`。
 
+## Micro 镜像兼容性
+
+在[已验证的 10 个地域](README.md#特殊规格适用地域)，以下 5 个镜像使用 **8 核 CPU、16 GiB 内存、30 GiB 磁盘** 预热成功。创建沙箱时请同时调整这三项配置。
+
+- `ghcr.io/proximal-labs/frontier-swe/pcqm4mv2-autoresearch:v4`（摘要前缀 `320565129e58`）
+- `ghcr.io/proximal-labs/frontier-swe/inference-system-optimization:v4`（摘要前缀 `552f44046680`）
+- `ghcr.io/proximal-labs/frontier-swe/granite-mamba2-inference-optimization:v4`（摘要前缀 `911a2b7a3da6`）
+- `ghcr.io/proximal-labs/frontier-swe/modular-stack-wan21:v4`（摘要前缀 `99cfd516938e`）
+- `ghcr.io/proximal-labs/frontier-swe/optimizer-design-task:v4`（摘要前缀 `ee4106fe2bbb`）
+
+## 镜像映射
+
 下表为杭州地址，其他地域将主机名中的 cn-hangzhou 替换为上面的地域 ID。
 
 | 原始镜像 | FC-E2B 杭州镜像 |

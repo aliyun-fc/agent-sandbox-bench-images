@@ -2,6 +2,18 @@
 
 `cn-beijing`、`ap-southeast-8`、`cn-chengdu`、`cn-hongkong`、`cn-hangzhou`、`ap-southeast-1`、`cn-shanghai`、`cn-shenzhen`、`ap-northeast-1`、`us-east-1`、`us-west-1`、`cn-wulanchabu`、`cn-zhongwei`。
 
+## Micro 镜像兼容性
+
+本清单对应 Micro 目录中的 SWE-rebench V2.1。在[已验证的 10 个地域](README.md#特殊规格适用地域)，以下 5 个镜像使用 **8 核 CPU、16 GiB 内存、30 GiB 磁盘** 预热成功。创建沙箱时请同时调整这三项配置。
+
+- `docker.io/swerebenchv2/rust-lang-cargo:13992-9ba3894`（摘要前缀 `d2b9265f6948`）
+- `docker.io/swerebenchv2/leafwing-studios-leafwing-input-manager:573-eaef092`（摘要前缀 `6ffcf5054151`）
+- `docker.io/swerebenchv2/filecoin-project-ref-fvm:2098-ed6d34a`（摘要前缀 `c497609e2f3f`）
+- `docker.io/swerebenchv2/filecoin-project-builtin-actors:948-ea76792`（摘要前缀 `2adeaad9ee04`）
+- `docker.io/swerebenchv2/filecoin-project-builtin-actors:936-11e8590`（摘要前缀 `d7e80e21bafa`）
+
+## 镜像映射
+
 下表为杭州地址，其他地域将主机名中的 cn-hangzhou 替换为上面的地域 ID。
 
 | 原始镜像 | FC-E2B 杭州镜像 |

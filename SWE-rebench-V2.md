@@ -2,6 +2,12 @@
 
 `cn-beijing`、`ap-southeast-8`、`cn-chengdu`、`cn-hongkong`、`cn-hangzhou`、`ap-southeast-1`、`cn-shanghai`、`cn-shenzhen`、`ap-northeast-1`、`us-east-1`、`us-west-1`、`cn-wulanchabu`、`cn-zhongwei`。
 
+## Micro 镜像兼容性
+
+本表与 [SWE-rebench V2 hub](SWE-rebench-V2-hub.md) 有同名同标签的源镜像。Hub 中使用 30 GiB 磁盘的 5 个镜像与本表同名条目的摘要均不同。请核对 FC-E2B 镜像标签开头的 12 位摘要前缀，避免将 Hub 的规格要求套用到本表。
+
+## 镜像映射
+
 下表为杭州地址，其他地域将主机名中的 cn-hangzhou 替换为上面的地域 ID。
 
 | 原始镜像 | FC-E2B 杭州镜像 |
