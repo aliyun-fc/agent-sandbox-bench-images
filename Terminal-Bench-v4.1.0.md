@@ -1,8 +1,8 @@
 # Terminal Bench 4.1.0 镜像映射
 
-`cn-beijing`、`ap-southeast-8`、`cn-chengdu`、`cn-hongkong`、`cn-hangzhou`、`ap-southeast-1`、`cn-shanghai`、`cn-shenzhen`、`ap-northeast-1`、`us-east-1`、`us-west-1`、`cn-wulanchabu`、`cn-zhongwei`。
+`cn-beijing`、`ap-southeast-8`、`cn-chengdu`、`cn-hongkong`、`cn-hangzhou`、`ap-southeast-1`、`cn-shanghai`、`cn-shenzhen`、`ap-northeast-1`、`us-east-1`、`us-west-1`、`cn-wulanchabu`、`cn-zhongwei`、`eu-central-1`。
 
-上述 13 个地域的镜像已分发。每个版本的 live-database-cutover-sidecar-mysql-db 镜像预热失败，其他镜像已完成预热。
+上述 14 个地域均已分发镜像。法兰克福（`eu-central-1`）仅完成镜像复制。其余 13 个地域中，`live-database-cutover-sidecar-mysql-db-v4.1.0` 使用 Oracle Linux，Micro 暂不支持，预热失败。其余 156 个标签对应的镜像已完成预热。
 
 下表为杭州地址，其他地域将主机名中的 cn-hangzhou 替换为上面的地域 ID。
 
