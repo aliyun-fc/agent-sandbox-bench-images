@@ -2,6 +2,21 @@
 
 `cn-beijing`、`ap-southeast-8`、`cn-chengdu`、`cn-hongkong`、`cn-hangzhou`、`ap-southeast-1`、`cn-shanghai`、`cn-shenzhen`、`ap-northeast-1`、`us-east-1`、`us-west-1`、`cn-wulanchabu`、`cn-zhongwei`。
 
+## Micro 镜像兼容性
+
+在[已验证的 10 个地域](README.md#特殊规格适用地域)，以下 3 个镜像使用 **8 核 CPU、16 GiB 内存、30 GiB 磁盘** 预热成功。创建沙箱时请同时调整这三项配置。
+
+- `docker.io/swerebench/sweb.eval.x86_64.torchjd_1776_torchjd-202:latest`（摘要前缀 `096c9aa8ff25`）
+- `docker.io/swerebench/sweb.eval.x86_64.openfreeenergy_1776_openfe-1186:latest`（摘要前缀 `39f35a53292c`）
+- `docker.io/swerebench/sweb.eval.x86_64.fepegar_1776_torchio-1116:latest`（摘要前缀 `851be6ba54bc`）
+
+以下两个 darts 镜像在杭州（`cn-hangzhou`）、新加坡（`ap-southeast-1`）和柔佛（`ap-southeast-8`）使用 **8 核 CPU、16 GiB 内存、30 GiB 磁盘**。其余 7 个已验证地域使用 **2 核 CPU、4 GiB 内存、15 GiB 磁盘**。
+
+- `docker.io/swerebench/sweb.eval.x86_64.unit8co_1776_darts-1415:latest`（摘要前缀 `4731f9684c23`）
+- `docker.io/swerebench/sweb.eval.x86_64.unit8co_1776_darts-2716:latest`（摘要前缀 `b70b0cbe8957`）
+
+## 镜像映射
+
 下表为杭州地址，其他地域将主机名中的 cn-hangzhou 替换为上面的地域 ID。
 
 | 原始镜像 | FC-E2B 杭州镜像 |

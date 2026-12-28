@@ -2,6 +2,20 @@
 
 `cn-beijing`、`ap-southeast-8`、`cn-chengdu`、`cn-hongkong`、`cn-hangzhou`、`ap-southeast-1`、`cn-shanghai`、`cn-shenzhen`、`us-east-1`、`us-west-1`、`cn-wulanchabu`、`cn-zhongwei`。
 
+## Micro 镜像兼容性
+
+在[已验证的 10 个地域](README.md#特殊规格适用地域)，以下 7 个镜像使用 **8 核 CPU、16 GiB 内存、30 GiB 磁盘** 预热成功。创建沙箱时请同时调整这三项配置。
+
+- `docker.io/aweaiteam/scaleswe:deepset-ai_haystack-experimental_pr57`（摘要前缀 `070b912ffa04`）
+- `docker.io/aweaiteam/scaleswe:durandtibo_coola_pr24`（摘要前缀 `0b23adc8cc28`）
+- `docker.io/aweaiteam/scaleswe:deepset-ai_haystack-experimental_pr62`（摘要前缀 `62723421cd1d`）
+- `docker.io/aweaiteam/scaleswe:deepset-ai_haystack-experimental_pr61`（摘要前缀 `a11a8cb45ca4`）
+- `docker.io/aweaiteam/scaleswe:deepset-ai_haystack-experimental_pr52`（摘要前缀 `c65f2097127e`）
+- `docker.io/aweaiteam/scaleswe:durandtibo_coola_pr113`（摘要前缀 `c6ecacd9e8c9`）
+- `docker.io/aweaiteam/scaleswe:deepset-ai_haystack-experimental_pr53`（摘要前缀 `fbcb62771a68`）
+
+## 镜像映射
+
 下表为杭州地址，其他地域将主机名中的 cn-hangzhou 替换为上面的地域 ID。
 
 | 原始镜像 | FC-E2B 杭州镜像 |

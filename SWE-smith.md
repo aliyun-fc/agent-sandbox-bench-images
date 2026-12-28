@@ -2,6 +2,15 @@
 
 `cn-beijing`、`ap-southeast-8`、`cn-chengdu`、`cn-hongkong`、`cn-hangzhou`、`ap-southeast-1`、`cn-shanghai`、`cn-shenzhen`、`ap-northeast-1`、`us-east-1`、`us-west-1`、`cn-wulanchabu`、`cn-zhongwei`。
 
+## Micro 镜像兼容性
+
+在[已验证的 10 个地域](README.md#特殊规格适用地域)，请为以下两个镜像分别配置资源。
+
+- `docker.io/swebench/swesmith.x86_64.scylladb_1776_seastar.7e457cf7:latest`（摘要前缀 `9ca14c58a484`）使用 **8 核 CPU、16 GiB 内存、30 GiB 磁盘**。
+- `docker.io/swebench/swesmith.x86_64.project-monai_1776_monai.a09c1f08:latest`（摘要前缀 `ada19e0d27da`）使用 **16 核 CPU、32 GiB 内存、60 GiB 磁盘**。
+
+## 镜像映射
+
 下表为杭州地址，其他地域将主机名中的 cn-hangzhou 替换为上面的地域 ID。
 
 | 原始镜像 | FC-E2B 杭州镜像 |
