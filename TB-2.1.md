@@ -1,0 +1,97 @@
+# TB 2.1 镜像映射
+
+`cn-beijing`、`ap-southeast-8`、`cn-chengdu`、`cn-hongkong`、`cn-hangzhou`、`ap-southeast-1`、`cn-shanghai`、`cn-shenzhen`、`ap-northeast-1`、`us-east-1`、`us-west-1`、`cn-wulanchabu`、`cn-zhongwei`。
+
+下表为杭州地址，其他地域将主机名中的 cn-hangzhou 替换为上面的地域 ID。
+
+| 原始镜像 | FC-E2B 杭州镜像 |
+|---|---|
+| `docker.io/alexgshaw/mailman:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:04fac73db7e2_docker.io_alexgshaw_mailman-20251031` |
+| `docker.io/alexgshaw/mcmc-sampling-stan:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:073fc36a3347_docker.io_alexgshaw_mcmc-sampling-stan-20251031` |
+| `docker.io/alexgshaw/make-mips-interpreter:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:082fc8821b31_docker.io_alexgshaw_make-mips-interpreter-20251031` |
+| `docker.io/alexgshaw/gcode-to-text:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:0979ef40c6a3_docker.io_alexgshaw_gcode-to-text-20251031` |
+| `docker.io/alexgshaw/db-wal-recovery:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:0e33ea5ec823_docker.io_alexgshaw_db-wal-recovery-20251031` |
+| `docker.io/alexgshaw/polyglot-c-py:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:0f1c3b7816d7_docker.io_alexgshaw_polyglot-c-py-20251031` |
+| `docker.io/alexgshaw/crack-7z-hash:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:0f4453abd774_docker.io_alexgshaw_crack-7z-hash-20251031` |
+| `docker.io/alexgshaw/distribution-search:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:1448f7aa1c60_docker.io_alexgshaw_distribution-search-20251031` |
+| `docker.io/alexgshaw/password-recovery:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:15fcd84bf3b0_docker.io_alexgshaw_password-recovery-20251031` |
+| `docker.io/alexgshaw/custom-memory-heap-crash:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:1895d7d6240d_docker.io_alexgshaw_custom-memory-heap-crash-20251031` |
+| `docker.io/alexgshaw/llm-inference-batching-scheduler:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:19e79aa49be4_docker.io_alexgshaw_llm-inference-batching-scheduler-20251031` |
+| `docker.io/alexgshaw/qemu-startup:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:1a666e049db5_docker.io_alexgshaw_qemu-startup-20251031` |
+| `docker.io/alexgshaw/query-optimize:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:28de7da87004_docker.io_alexgshaw_query-optimize-20251031` |
+| `docker.io/alexgshaw/circuit-fibsqrt:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:29783439f529_docker.io_alexgshaw_circuit-fibsqrt-20251031` |
+| `docker.io/alexgshaw/code-from-image:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:2be9cdb746ed_docker.io_alexgshaw_code-from-image-20251031` |
+| `docker.io/alexgshaw/kv-store-grpc:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:3399400800dc_docker.io_alexgshaw_kv-store-grpc-20251031` |
+| `docker.io/alexgshaw/build-cython-ext:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:3612a38fadb8_docker.io_alexgshaw_build-cython-ext-20251031` |
+| `docker.io/alexgshaw/write-compressor:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:3618e1f8a997_docker.io_alexgshaw_write-compressor-20251031` |
+| `docker.io/alexgshaw/fix-git:20260403` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:389b9c824761_docker.io_alexgshaw_fix-git-20260403` |
+| `docker.io/alexgshaw/polyglot-rust-c:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:3ba84f0e138a_docker.io_alexgshaw_polyglot-rust-c-20251031` |
+| `docker.io/alexgshaw/train-fasttext:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:3c77da9617e7_docker.io_alexgshaw_train-fasttext-20251031` |
+| `docker.io/alexgshaw/torch-pipeline-parallelism:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:3cb7b39d86f1_docker.io_alexgshaw_torch-pipeline-parallelism-20251031` |
+| `docker.io/alexgshaw/mteb-leaderboard:20260430` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:3eb9e900bf0a_docker.io_alexgshaw_mteb-leaderboard-20260430` |
+| `docker.io/alexgshaw/raman-fitting:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:401fa95d5d49_docker.io_alexgshaw_raman-fitting-20251031` |
+| `docker.io/alexgshaw/path-tracing:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:4b44725102cd_docker.io_alexgshaw_path-tracing-20251031` |
+| `docker.io/alexgshaw/sanitize-git-repo:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:4b5234da5bb0_docker.io_alexgshaw_sanitize-git-repo-20251031` |
+| `docker.io/alexgshaw/openssl-selfsigned-cert:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:4c948a4e630a_docker.io_alexgshaw_openssl-selfsigned-cert-20251031` |
+| `docker.io/alexgshaw/dna-insert:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:4dd8760694e3_docker.io_alexgshaw_dna-insert-20251031` |
+| `docker.io/alexgshaw/model-extraction-relu-logits:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:52fe1f089f38_docker.io_alexgshaw_model-extraction-relu-logits-20251031` |
+| `docker.io/alexgshaw/gpt2-codegolf:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:537e7bd26b02_docker.io_alexgshaw_gpt2-codegolf-20251031` |
+| `docker.io/alexgshaw/qemu-alpine-ssh:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:541e8214a8c4_docker.io_alexgshaw_qemu-alpine-ssh-20251031` |
+| `docker.io/alexgshaw/constraints-scheduling:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:567ce5a189f8_docker.io_alexgshaw_constraints-scheduling-20251031` |
+| `docker.io/alexgshaw/tune-mjcf:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:56c197739db2_docker.io_alexgshaw_tune-mjcf-20251031` |
+| `docker.io/alexgshaw/build-pmars:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:57a82706f749_docker.io_alexgshaw_build-pmars-20251031` |
+| `docker.io/alexgshaw/cobol-modernization:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:593ab9df3d83_docker.io_alexgshaw_cobol-modernization-20251031` |
+| `docker.io/alexgshaw/bn-fit-modify:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:5aeb11ca6e80_docker.io_alexgshaw_bn-fit-modify-20251031` |
+| `docker.io/alexgshaw/git-multibranch:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:5bc449921c13_docker.io_alexgshaw_git-multibranch-20251031` |
+| `docker.io/alexgshaw/protein-assembly:20260403` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:602c467ae6b6_docker.io_alexgshaw_protein-assembly-20260403` |
+| `docker.io/alexgshaw/vulnerable-secret:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:61ebb40454dd_docker.io_alexgshaw_vulnerable-secret-20251031` |
+| `docker.io/alexgshaw/git-leak-recovery:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:62160e522a42_docker.io_alexgshaw_git-leak-recovery-20251031` |
+| `docker.io/alexgshaw/pytorch-model-recovery:20260430` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:63c804250786_docker.io_alexgshaw_pytorch-model-recovery-20260430` |
+| `docker.io/alexgshaw/modernize-scientific-stack:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:64e69cee13bf_docker.io_alexgshaw_modernize-scientific-stack-20251031` |
+| `docker.io/alexgshaw/fix-ocaml-gc:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:66a1e2293076_docker.io_alexgshaw_fix-ocaml-gc-20251031` |
+| `docker.io/alexgshaw/extract-elf:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:6932e4cb3184_docker.io_alexgshaw_extract-elf-20251031` |
+| `docker.io/alexgshaw/nginx-request-logging:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:693e64431a0d_docker.io_alexgshaw_nginx-request-logging-20251031` |
+| `docker.io/alexgshaw/large-scale-text-editing:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:719adca3f138_docker.io_alexgshaw_large-scale-text-editing-20251031` |
+| `docker.io/alexgshaw/extract-moves-from-video:20260403` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:74ef87375ce2_docker.io_alexgshaw_extract-moves-from-video-20260403` |
+| `docker.io/alexgshaw/path-tracing-reverse:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:7911e42479d8_docker.io_alexgshaw_path-tracing-reverse-20251031` |
+| `docker.io/alexgshaw/overfull-hbox:20260403` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:7dca952bb673_docker.io_alexgshaw_overfull-hbox-20260403` |
+| `docker.io/alexgshaw/make-doom-for-mips:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:80a9459f1b94_docker.io_alexgshaw_make-doom-for-mips-20251031` |
+| `docker.io/alexgshaw/cancel-async-tasks:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:84c7fae6b256_docker.io_alexgshaw_cancel-async-tasks-20251031` |
+| `docker.io/alexgshaw/build-pov-ray:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:874baf49341e_docker.io_alexgshaw_build-pov-ray-20251031` |
+| `docker.io/alexgshaw/mteb-retrieve:20260430` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:8b3220cd2548_docker.io_alexgshaw_mteb-retrieve-20260430` |
+| `docker.io/alexgshaw/multi-source-data-merger:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:8b32782078ff_docker.io_alexgshaw_multi-source-data-merger-20251031` |
+| `docker.io/alexgshaw/regex-log:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:90101b2e8153_docker.io_alexgshaw_regex-log-20251031` |
+| `docker.io/alexgshaw/caffe-cifar-10:20260403` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:929a6d631b59_docker.io_alexgshaw_caffe-cifar-10-20260403` |
+| `docker.io/alexgshaw/filter-js-from-html:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:92acda0f124b_docker.io_alexgshaw_filter-js-from-html-20251031` |
+| `docker.io/alexgshaw/reshard-c4-data:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:92d209e70478_docker.io_alexgshaw_reshard-c4-data-20251031` |
+| `docker.io/alexgshaw/sparql-university:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:92fa4304e511_docker.io_alexgshaw_sparql-university-20251031` |
+| `docker.io/alexgshaw/portfolio-optimization:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:93461db3cec6_docker.io_alexgshaw_portfolio-optimization-20251031` |
+| `docker.io/alexgshaw/adaptive-rejection-sampler:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:985bed39e844_docker.io_alexgshaw_adaptive-rejection-sampler-20251031` |
+| `docker.io/alexgshaw/count-dataset-tokens:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:9c513c4ba342_docker.io_alexgshaw_count-dataset-tokens-20251031` |
+| `docker.io/alexgshaw/configure-git-webserver:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:9e48389b917f_docker.io_alexgshaw_configure-git-webserver-20251031` |
+| `docker.io/alexgshaw/video-processing:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:a2c0f39e3ab0_docker.io_alexgshaw_video-processing-20251031` |
+| `docker.io/alexgshaw/hf-model-inference:20260430` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:a88d98a849e8_docker.io_alexgshaw_hf-model-inference-20260430` |
+| `docker.io/alexgshaw/sqlite-db-truncate:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:aabac93c93bd_docker.io_alexgshaw_sqlite-db-truncate-20251031` |
+| `docker.io/alexgshaw/winning-avg-corewars:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:ad7a6b1c53ae_docker.io_alexgshaw_winning-avg-corewars-20251031` |
+| `docker.io/alexgshaw/rstan-to-pystan:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:b23d48839408_docker.io_alexgshaw_rstan-to-pystan-20251031` |
+| `docker.io/alexgshaw/schemelike-metacircular-eval:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:b485be38bf80_docker.io_alexgshaw_schemelike-metacircular-eval-20251031` |
+| `docker.io/alexgshaw/chess-best-move:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:bb447f94d9e2_docker.io_alexgshaw_chess-best-move-20251031` |
+| `docker.io/alexgshaw/feal-differential-cryptanalysis:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:bea93bafe9ea_docker.io_alexgshaw_feal-differential-cryptanalysis-20251031` |
+| `docker.io/alexgshaw/merge-diff-arc-agi-task:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:bfc2a235f2ce_docker.io_alexgshaw_merge-diff-arc-agi-task-20251031` |
+| `docker.io/alexgshaw/torch-tensor-parallelism:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:c50ac169e114_docker.io_alexgshaw_torch-tensor-parallelism-20251031` |
+| `docker.io/alexgshaw/install-windows-3.11:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:c6695097316e_docker.io_alexgshaw_install-windows-3.11-20251031` |
+| `docker.io/alexgshaw/pytorch-model-cli:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:c996884b5fb5_docker.io_alexgshaw_pytorch-model-cli-20251031` |
+| `docker.io/alexgshaw/fix-code-vulnerability:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:cac325252991_docker.io_alexgshaw_fix-code-vulnerability-20251031` |
+| `docker.io/alexgshaw/largest-eigenval:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:cb9e3e3b09d0_docker.io_alexgshaw_largest-eigenval-20251031` |
+| `docker.io/alexgshaw/log-summary-date-ranges:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:cbeb6ba905c2_docker.io_alexgshaw_log-summary-date-ranges-20251031` |
+| `docker.io/alexgshaw/pypi-server:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:d18bb30f47c7_docker.io_alexgshaw_pypi-server-20251031` |
+| `docker.io/alexgshaw/dna-assembly:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:d1adf6835f1d_docker.io_alexgshaw_dna-assembly-20251031` |
+| `docker.io/alexgshaw/sam-cell-seg:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:d76bdeef19d8_docker.io_alexgshaw_sam-cell-seg-20251031` |
+| `docker.io/alexgshaw/break-filter-js-from-html:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:d7bfb45e47cf_docker.io_alexgshaw_break-filter-js-from-html-20251031` |
+| `docker.io/alexgshaw/prove-plus-comm:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:e26741d01681_docker.io_alexgshaw_prove-plus-comm-20251031` |
+| `docker.io/alexgshaw/regex-chess:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:e3b6d61d2d39_docker.io_alexgshaw_regex-chess-20251031` |
+| `docker.io/alexgshaw/feal-linear-cryptanalysis:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:ea78749a8422_docker.io_alexgshaw_feal-linear-cryptanalysis-20251031` |
+| `docker.io/alexgshaw/headless-terminal:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:eb7e209672bf_docker.io_alexgshaw_headless-terminal-20251031` |
+| `docker.io/alexgshaw/financial-document-processor:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:ef6c9cfaaf14_docker.io_alexgshaw_financial-document-processor-20251031` |
+| `docker.io/alexgshaw/compile-compcert:20260403` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:f60236a4fe55_docker.io_alexgshaw_compile-compcert-20260403` |
+| `docker.io/alexgshaw/sqlite-with-gcov:20251031` | `fc-e2b-registry.cn-hangzhou.cr.aliyuncs.com/bench-v2/swebench:f986820b00c7_docker.io_alexgshaw_sqlite-with-gcov-20251031` |
