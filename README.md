@@ -56,3 +56,7 @@
 - [SEC-bench Pro](SEC-bench-Pro.md)
 - [Toolathlon](Toolathlon.md)
 - [Mars base](Mars-base.md)
+
+## 模板镜像
+
+- [Template Release](Template-Release.md)
